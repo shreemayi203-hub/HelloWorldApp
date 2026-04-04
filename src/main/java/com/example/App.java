@@ -5,7 +5,14 @@ package com.example;
  */
 public class App {
     public static void main(String[] args) {
-       String name = (args.length > 0) ? args[0] : "World";
-       System.out.println("Hello, " + name);
+       if (args.length == 0) {
+            System.out.println("Hello, World");
+        } else {
+            for (String name : args) {
+                System.out.println("Hello, " + name);
+            }
+        }
     }
 }
+
+
